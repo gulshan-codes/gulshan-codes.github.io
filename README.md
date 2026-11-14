@@ -7,8 +7,6 @@ You can view the live site here: [https://gulshan-codes.github.io](https://gulsh
 ## 🛠️ Built With
 
 - **HTML5** - For the structure of the site
-- **CSS3** - For styling and responsiveness (Optional, if you add it later)
-- **JavaScript** - For interactivity (Optional, if you add it later)
 
 ## 📂 Project Structure
 
