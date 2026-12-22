@@ -1,22 +1,42 @@
-# My Personal Website 🚀
+# Gulshan Verma | Data Analyst Portfolio
 
-Welcome to the repository for my personal website/portfolio, hosted via GitHub Pages! 
+My personal portfolio, featuring an interactive explorer of my loan approval analysis.
 
-You can view the live site here: [https://gulshan-codes.github.io](https://gulshan-codes.github.io)
+**Live site:** https://gulshan-codes.github.io
 
-## 🛠️ Built With
+## What's on the site
 
-- **HTML5** - For the structure of the site
+- **Interactive loan explorer:** filter 614 applications by credit history and property area and see the approval rate update
+- **Project findings:** key results, the Power BI dashboard and one of the SQL queries behind it
+- **Upcoming work:** marketing ROI and funnel analysis, and customer churn analysis
+- **Skills, education and contact links**
 
-## 📂 Project Structure
+## Featured project: Loan Approval Analysis
 
-- `index.html` - The main landing page and entry point of the website.
-- `README.md` - Project documentation (what you are reading right now!).
+| Finding | Result |
+|---|---|
+| Overall approval rate | 68.7% |
+| Good credit history | 79.6% approved |
+| Poor credit history | 7.9% approved |
 
-## 🧑‍💻 How to Run This Project Locally
+These are patterns in past decisions, not proof of cause.
 
-If you want to clone this repository and run it on your local machine:
+[View the full project](https://github.com/gulshan-codes/loan-approval-analysis)
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/gulshan-codes/gulshan-codes.github.io.git](https://github.com/gulshan-codes/gulshan-codes.github.io.git)
+## Built with
+
+HTML, CSS and JavaScript, hosted on GitHub Pages. No frameworks or build step.
+
+## Run it locally
+
+```bash
+git clone https://github.com/gulshan-codes/gulshan-codes.github.io.git
+```
+
+Then open `index.html` in your browser. An internet connection is needed to load the font and dashboard image.
+
+## Contact
+
+- [Email](mailto:gulshanverma2909@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/gulshan-verma-169b22375/)
+- [GitHub](https://github.com/gulshan-codes)
