@@ -37,6 +37,6 @@ Then open `index.html` in your browser. An internet connection is needed to load
 
 ## Contact
 
-- [Email](mailto:gulshanverma2909@gmail.com)
+- [[Email](mailto:soulpath2312@gmail.com)](https://www.linkedin.com/in/gulshan-verma-169b22375)
 - [LinkedIn](https://www.linkedin.com/in/gulshan-verma-169b22375/)
 - [GitHub](https://github.com/gulshan-codes)
